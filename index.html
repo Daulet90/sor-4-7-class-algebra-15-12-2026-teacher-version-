@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>БЖБ №4 · Алгебра · 7Ә — мұғалімге арналған нұсқа</title>
+<style>
+  :root{--bg:#f3f2ee;--card:#fff;--line:#d9d6cc;--ink:#1c1c1c;--muted:#5f5f5f;--navy:#1f3a5f;--ok:#2f6b3a;--okbg:#eef6ef;--warn:#8a2b1f;--soft:#eef1f5}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;font-size:16px;line-height:1.55}
+  .wrap{max-width:860px;margin:0 auto;padding:16px}
+  .serif,h1,h2,h3{font-family:"Times New Roman","Noto Serif","PT Serif",serif}
+  .top{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--navy);padding:22px}
+  .top .kind{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center}
+  .top h1{margin:6px 0 2px;text-align:center;color:var(--navy);font-size:25px}
+  .top .topic{text-align:center;font-family:"Times New Roman","Noto Serif",serif;font-size:18px;margin:0 0 14px}
+  .tag{display:inline-block;background:var(--warn);color:#fff;font-size:12px;padding:2px 8px;border-radius:2px;letter-spacing:.05em}
+  .meta{border-top:1px solid var(--line);padding-top:10px}
+  .meta div{display:flex;justify-content:space-between;gap:12px;padding:2px 0;font-size:15px}
+  .meta span:first-child{color:var(--muted)} .meta span:last-child{font-weight:600;text-align:right}
+  .tabs{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;gap:6px;padding:12px 0;flex-wrap:wrap}
+  .tabs button{flex:1;min-width:120px;border:1px solid var(--navy);background:#fff;color:var(--navy);padding:10px;font-size:15px;font-weight:600;cursor:pointer;border-radius:3px;font-family:inherit}
+  .tabs button.on{background:var(--navy);color:#fff}
+  .sec{display:none}.sec.on{display:block}
+  h2{color:var(--navy);font-size:22px;margin:8px 0 10px;border-bottom:2px solid var(--navy);padding-bottom:4px}
+  .q{background:var(--card);border:1px solid var(--line);padding:16px 18px;margin:14px 0;page-break-inside:avoid}
+  .qh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px;gap:10px}
+  .qn{font-family:"Times New Roman","Noto Serif",serif;font-weight:700;font-size:18px;color:var(--navy)}
+  .qp{font-size:13px;color:var(--muted);text-align:right}
+  .ru{font-style:italic;color:var(--muted);font-size:14.5px;margin:4px 0 10px}
+  .math{font-family:"Times New Roman","Noto Serif",serif;font-size:1.1em;font-style:italic;white-space:nowrap}
+  .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-family:"Times New Roman","Noto Serif",serif;font-style:italic;line-height:1.05;margin:0 2px}
+  .fr>span:first-child{border-bottom:1px solid currentColor;padding:0 3px}
+  .data{font-family:"Times New Roman","Noto Serif",serif;font-size:17px;background:#faf9f6;border:1px dashed #c9c5b9;padding:8px 12px;margin:8px 0;word-spacing:3px}
+  .opts{margin:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .opt{border:1px solid #d3d0c6;padding:7px 10px;border-radius:3px}
+  .opt.ok{border-color:var(--ok);background:var(--okbg);font-weight:600}
+  .opt.ok::after{content:" ✓";color:var(--ok)}
+  .ans{background:var(--okbg);border-left:4px solid var(--ok);padding:8px 12px;margin:10px 0;font-weight:600;color:var(--ok)}
+  .ans .math{color:var(--ink)}
+  .sol{border-left:3px solid var(--navy);background:var(--soft);padding:8px 12px;margin:8px 0}
+  .sol b.h{display:block;color:var(--navy);margin-bottom:2px}
+  .sol ol{margin:4px 0;padding-left:20px}
+  .sol .ru{margin:4px 0 0}
+  .err{border-left:3px solid var(--warn);background:#fbf3f1;padding:6px 12px;margin:8px 0;font-size:14.5px}
+  .desc{width:100%;border-collapse:collapse;margin-top:8px;font-size:14.5px}
+  .desc th,.desc td{border:1px solid #b9b6ac;padding:5px 8px;text-align:left;vertical-align:top}
+  .desc th{background:#f2f1ec}
+  .desc td:last-child,.desc th:last-child{text-align:center;width:60px}
+  .tw{overflow-x:auto;margin:8px 0}
+  table.t{border-collapse:collapse;font-family:"Times New Roman","Noto Serif",serif;font-size:16px}
+  table.t th,table.t td{border:1px solid #9d9a90;padding:5px 9px;text-align:center}
+  table.t th{background:#f2f1ec;font-weight:600;text-align:left;font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:13.5px;min-width:96px}
+  table.t td.g{background:var(--okbg);color:var(--ok);font-weight:700}
+  table.t td.bad{background:#f8dcd6;color:var(--warn);font-weight:700}
+  svg.gr{display:block;width:100%;max-width:340px;height:auto;margin:6px auto 10px;background:#fff}
+  svg.gr .g{stroke:#e1ded6;stroke-width:1} svg.gr .ax{stroke:#222;stroke-width:1.4}
+  svg.gr text{font-family:"Times New Roman",serif;font-size:11px;fill:#222}
+  svg.gr .cv{fill:none;stroke:var(--navy);stroke-width:2.2} svg.gr .ds{stroke:#555;stroke-width:1;stroke-dasharray:3 3}
+  .crit{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+  .crit th,.crit td{border:1px solid #9d9a90;padding:7px 9px;vertical-align:top;text-align:left}
+  .crit th{background:var(--navy);color:#fff;font-weight:600}
+  .crit td.c{text-align:center}
+  .crit tr.sum td{font-weight:700;background:#f2f1ec}
+  .key{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+  .key th,.key td{border:1px solid #9d9a90;padding:6px 8px;text-align:center}
+  .key th{background:#f2f1ec}
+  .key td.l{text-align:left}
+  .box{background:var(--card);border:1px solid var(--line);padding:14px 16px;margin:14px 0}
+  .print{border:1px solid var(--navy);background:#fff;color:var(--navy);padding:8px 14px;border-radius:3px;cursor:pointer;font-weight:600;font-family:inherit;margin-top:12px}
+  @media(max-width:560px){.opts{grid-template-columns:1fr}.q{padding:13px 12px}}
+  @media print{
+    body{background:#fff}.tabs,.print{display:none}.sec{display:block!important}
+    .sec{page-break-before:always}.sec:first-of-type{page-break-before:auto}
+    .q,.box,.top{border-color:#999}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <div class="kind">Бөлім бойынша жиынтық бағалау · <span class="tag">МҰҒАЛІМГЕ</span></div>
+  <h1>БЖБ №4 · Алгебра · 7Ә</h1>
+  <p class="topic">y = ax², y = ax³, y = k/x функциялары. Вариациялық қатар. Абсолютті және салыстырмалы жиілік. Жиілік кестесі. Жиілік алқабы</p>
+  <div class="meta">
+    <div><span>Мұғалім</span><span>математика пәнінің мұғалімі – Кунгозин Даулет Багдашұлы</span></div>
+    <div><span>Орындау уақыты</span><span>25 минут</span></div>
+    <div><span>Ең жоғары балл</span><span>13 балл</span></div>
+    <div><span>Құрамы</span><span>2 нұсқа × 10 тапсырма</span></div>
+  </div>
+  <button class="print" onclick="window.print()">Басып шығару / PDF</button>
+</div>
+
+<div class="tabs">
+  <button data-s="sCrit" class="on">Критерийлер</button>
+  <button data-s="sKey">Жауаптар кілті</button>
+  <button data-s="sV1">1-нұсқа · талдау</button>
+  <button data-s="sV2">2-нұсқа · талдау</button>
+</div>
+
+<!-- ============ КРИТЕРИЙЛЕР ============ -->
+<section id="sCrit" class="sec on">
+  <h2>Бағалау критерийлері</h2>
+  <p class="ru">Критерии оценивания (одинаковы для обоих вариантов)</p>
+  <div class="tw">
+  <table class="crit">
+    <tr><th>Оқу мақсаты</th><th>Бағалау критерийі</th><th>№</th><th>Дескриптор<br><span style="font-weight:400;font-size:13px">Білім алушы</span></th><th>Балл</th></tr>
+    <tr><td rowspan="4">7.4.1.12</td><td rowspan="4">y = ax², y = ax³, y = k/x (k≠0) функцияларының графиктерін және қасиеттерін біледі</td>
+        <td class="c">1</td><td>функция графигіне тиісті нүктені анықтайды</td><td class="c">1</td></tr>
+    <tr><td class="c">2</td><td>нүкте координаталарын пайдаланып, <i>k</i> коэффициентін табады</td><td class="c">1</td></tr>
+    <tr><td class="c">3</td><td>гиперболаның орналасуы және белгіленген нүкте бойынша функцияны анықтайды</td><td class="c">1</td></tr>
+    <tr><td class="c">4</td><td>нүкте координаталарын пайдаланып, <i>a</i> коэффициентін табады</td><td class="c">1</td></tr>
+    <tr><td rowspan="2">7.3.3.1</td><td rowspan="2">Таңдама, вариациялық қатар, нұсқа ұғымдарын меңгерген</td>
+        <td class="c" rowspan="2">5</td><td>таңдаманың көлемін табады</td><td class="c">1</td></tr>
+    <tr><td>вариациялық қатардың құлашын табады</td><td class="c">1</td></tr>
+    <tr><td rowspan="2">7.3.3.2<br>7.3.3.4</td><td rowspan="2">Таңдаманы жиілік кестесі түрінде көрсетеді, абсолютті және салыстырмалы жиіліктерді есептейді</td>
+        <td class="c">6</td><td>барлық нұсқалардың абсолютті жиіліктерін дұрыс жазады (5 ұяшық — 2 балл; 3–4 ұяшық — 1 балл)</td><td class="c">2</td></tr>
+    <tr><td class="c">7</td><td>нұсқаның салыстырмалы жиілігін есептейді</td><td class="c">1</td></tr>
+    <tr><td>7.3.3.5</td><td>Кестедегі деректердің дұрыстығын тексереді</td>
+        <td class="c">8</td><td>кестедегі қатені анықтап, дұрыс тұжырымды таңдайды</td><td class="c">1</td></tr>
+    <tr><td rowspan="3">7.3.3.6<br>7.3.3.7</td><td rowspan="3">Жиілік алқабы түрінде берілген статистикалық ақпаратты талдайды</td>
+        <td class="c" rowspan="2">9</td><td>ең үлкен жиілікке ие нұсқаны анықтайды</td><td class="c">1</td></tr>
+    <tr><td>жиілік алқабы бойынша таңдама көлемін табады</td><td class="c">1</td></tr>
+    <tr><td class="c">10</td><td>шартты қанағаттандыратын нұсқалардың үлесін пайызбен есептейді</td><td class="c">1</td></tr>
+    <tr class="sum"><td colspan="4" style="text-align:right">Барлығы</td><td class="c">13</td></tr>
+  </table>
+  </div>
+
+  <div class="box">
+    <b>Электрондық тестегі айыппұл ережесі</b>
+    <p style="margin:4px 0">Тест кезінде оқушы бетті жапса немесе басқа бетке/қосымшаға өтсе, әр шығу тіркеледі және қорытынды балл <b>әр рет үшін 1 балға</b> төмендетіледі (балл 0-ден төмен түспейді). Беттен шығу саны мен айыппұл Google Таблицада көрсетіледі.</p>
+    <p class="ru">При каждом сворачивании/переключении вкладки итоговый балл снижается на 1 (не ниже 0). Количество выходов и штраф фиксируются в таблице.</p>
+    <b>Сан түріндегі жауаптарды тексеру</b>
+    <p style="margin:4px 0">Тест эквивалентті жазуларды бірдей қабылдайды: <span class="math">−1/2</span> = <span class="math">−0,5</span> = <span class="math">−0.5</span>; <span class="math">5/20</span> = <span class="math">1/4</span> = <span class="math">0,25</span> = <span class="math">25%</span> (7-тапсырма).</p>
+  </div>
+</section>
+
+<!-- ============ ЖАУАПТАР КІЛТІ ============ -->
+<section id="sKey" class="sec">
+  <h2>Жауаптар кілті</h2>
+  <p class="ru">Ключ ответов для быстрой проверки</p>
+  <div class="tw">
+  <table class="key">
+    <tr><th>№</th><th>Оқу мақсаты</th><th>1-нұсқа</th><th>2-нұсқа</th><th>Балл</th></tr>
+    <tr><td>1</td><td>7.4.1.12</td><td>A) (−2; 8)</td><td>C) (2; −12)</td><td>1</td></tr>
+    <tr><td>2</td><td>7.4.1.12</td><td>k = −12</td><td>k = 10</td><td>1</td></tr>
+    <tr><td>3</td><td>7.4.1.12</td><td>C) y = −3/x</td><td>B) y = 2/x</td><td>1</td></tr>
+    <tr><td>4</td><td>7.4.1.12</td><td>a = −1/2 (−0,5)</td><td>a = −1/4 (−0,25)</td><td>1</td></tr>
+    <tr><td>5</td><td>7.3.3.1</td><td>а) n = 20; ә) R = 4</td><td>а) n = 25; ә) R = 4</td><td>2</td></tr>
+    <tr><td>6</td><td>7.3.3.2, 7.3.3.4</td><td>x: 0,1,2,3,4<br>n: 1, 4, 8, 5, 2</td><td>x: 1,2,3,4,5<br>n: 4, 8, 7, 4, 2</td><td>2</td></tr>
+    <tr><td>7</td><td>7.3.3.2</td><td>w = 0,25 (5/20)</td><td>w = 0,28 (7/25)</td><td>1</td></tr>
+    <tr><td>8</td><td>7.3.3.5</td><td>B</td><td>C</td><td>1</td></tr>
+    <tr><td>9</td><td>7.3.3.6, 7.3.3.7</td><td>а) x = 7; ә) n = 25</td><td>а) x = 4; ә) n = 30</td><td>2</td></tr>
+    <tr><td>10</td><td>7.3.3.7</td><td>44%</td><td>30%</td><td>1</td></tr>
+    <tr><th colspan="4" style="text-align:right">Барлығы</th><th>13</th></tr>
+  </table>
+  </div>
+</section>
+
+<section id="sV1" class="sec"></section>
+<section id="sV2" class="sec"></section>
+
+</div>
+
+<script>
+const F=(a,b)=>`<span class="fr"><span>${a}</span><span>${b}</span></span>`;
+const M=s=>`<span class="math">${s}</span>`;
+
+function hyperSVG(k,mp){
+  const R=5,u=26,p=24,W=2*R*u+2*p,X=x=>p+(x+R)*u,Y=y=>p+(R-y)*u;
+  let s=`<svg class="gr" viewBox="0 0 ${W} ${W}" xmlns="http://www.w3.org/2000/svg">`;
+  for(let i=-R;i<=R;i++){s+=`<line class="g" x1="${X(i)}" y1="${Y(R)}" x2="${X(i)}" y2="${Y(-R)}"/><line class="g" x1="${X(-R)}" y1="${Y(i)}" x2="${X(R)}" y2="${Y(i)}"/>`;}
+  s+=`<line class="ax" x1="${X(-R)}" y1="${Y(0)}" x2="${X(R)+10}" y2="${Y(0)}"/><polygon points="${X(R)+12},${Y(0)} ${X(R)+4},${Y(0)-4} ${X(R)+4},${Y(0)+4}" fill="#222"/>`;
+  s+=`<line class="ax" x1="${X(0)}" y1="${Y(-R)}" x2="${X(0)}" y2="${Y(R)-10}"/><polygon points="${X(0)},${Y(R)-12} ${X(0)-4},${Y(R)-4} ${X(0)+4},${Y(R)-4}" fill="#222"/>`;
+  s+=`<text x="${X(R)+2}" y="${Y(0)-7}" font-style="italic">x</text><text x="${X(0)+7}" y="${Y(R)-4}" font-style="italic">y</text><text x="${X(0)-11}" y="${Y(0)+13}">O</text>`;
+  for(let i=-4;i<=4;i++){if(!i)continue;const t=i<0?'−'+(-i):i;s+=`<text x="${X(i)}" y="${Y(0)+13}" text-anchor="middle">${t}</text><text x="${X(0)-5}" y="${Y(i)+4}" text-anchor="end">${t}</text>`;}
+  [1,-1].forEach(sg=>{const pts=[];for(let t=0.3;t<=R+1e-9;t+=0.02){const x=sg*t,y=k/x;if(Math.abs(y)<=R)pts.push(X(x).toFixed(1)+','+Y(y).toFixed(1));}s+=`<polyline class="cv" points="${pts.join(' ')}"/>`;});
+  s+=`<line class="ds" x1="${X(mp[0])}" y1="${Y(0)}" x2="${X(mp[0])}" y2="${Y(mp[1])}"/><line class="ds" x1="${X(0)}" y1="${Y(mp[1])}" x2="${X(mp[0])}" y2="${Y(mp[1])}"/><circle cx="${X(mp[0])}" cy="${Y(mp[1])}" r="3.6" fill="#222"/>`;
+  return s+'</svg>';
+}
+function polySVG(xs,fs){
+  const n=xs.length,maxY=Math.max(...fs)+1,ux=44,uy=22,pl=38,pt=26,pb=34,pr=34,W=pl+(n+1)*ux+pr,H=pt+maxY*uy+pb;
+  const X=i=>pl+(i+1)*ux,Y=v=>pt+(maxY-v)*uy;
+  let s=`<svg class="gr" style="max-width:400px" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+  for(let i=-1;i<=n;i++)s+=`<line class="g" x1="${X(i)}" y1="${Y(0)}" x2="${X(i)}" y2="${Y(maxY)}"/>`;
+  for(let v=0;v<=maxY;v++)s+=`<line class="g" x1="${X(-1)}" y1="${Y(v)}" x2="${X(n)}" y2="${Y(v)}"/>`;
+  s+=`<line class="ax" x1="${X(-1)}" y1="${Y(0)}" x2="${X(n)+12}" y2="${Y(0)}"/><polygon points="${X(n)+14},${Y(0)} ${X(n)+6},${Y(0)-4} ${X(n)+6},${Y(0)+4}" fill="#222"/>`;
+  s+=`<line class="ax" x1="${X(-1)}" y1="${Y(0)}" x2="${X(-1)}" y2="${Y(maxY)-12}"/><polygon points="${X(-1)},${Y(maxY)-14} ${X(-1)-4},${Y(maxY)-6} ${X(-1)+4},${Y(maxY)-6}" fill="#222"/>`;
+  for(let v=0;v<=maxY;v++)s+=`<text x="${X(-1)-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  xs.forEach((x,i)=>{s+=`<text x="${X(i)}" y="${Y(0)+15}" text-anchor="middle">${x}</text>`;});
+  s+=`<text x="${X(n)+4}" y="${Y(0)+28}" text-anchor="end" font-style="italic">x</text><text x="${X(-1)+7}" y="${Y(maxY)-4}" font-style="italic">n</text>`;
+  s+=`<polyline class="cv" points="${fs.map((f,i)=>X(i)+','+Y(f)).join(' ')}"/>`;
+  fs.forEach((f,i)=>{s+=`<circle cx="${X(i)}" cy="${Y(f)}" r="3.6" fill="#222"/>`;});
+  return s+'</svg>';
+}
+const T=rows=>'<div class="tw"><table class="t">'+rows.map(r=>'<tr><th>'+r[0]+'</th>'+r.slice(1).map(c=>typeof c==='object'?`<td class="${c.c}">${c.v}</td>`:'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table></div>';
+const opts=(arr,ok)=>'<div class="opts">'+arr.map((o,j)=>`<div class="opt${j===ok?' ok':''}">${'ABCD'[j]}) ${o}</div>`).join('')+'</div>';
+const D=rows=>'<table class="desc"><tr><th>Дескриптор</th><th>Балл</th></tr>'+rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')+'</table>';
+
+const DATA1=[2,3,1,2,4,3,2,1,2,3,0,2,3,4,2,1,2,3,2,1];
+const DATA2=[2,3,1,2,5,3,2,4,1,2,3,3,2,4,1,5,2,3,4,2,3,1,2,4,3];
+
+const V={
+1:[
+ {pts:1,obj:'7.4.1.12',
+  q:`${M('y = 2x²')} функциясының графигіне тиісті нүктені көрсетіңіз.`+opts([M('(−2; 8)'),M('(2; 4)'),M('(−2; −8)'),M('(3; 12)')],0),
+  ru:'Укажите точку, принадлежащую графику функции y = 2x².',
+  ans:`Жауабы: A) ${M('(−2; 8)')}`,
+  sol:`<ol><li>Нүкте графикке тиісті болуы үшін оның координаталары ${M('y = 2x²')} теңдігін қанағаттандыруы керек.</li>
+       <li>${M('x = −2')}: ${M('y = 2·(−2)² = 2·4 = 8')} — ${M('(−2; 8)')} тиісті ✓</li>
+       <li>${M('(2; 4)')}: ${M('2·2² = 8 ≠ 4')}; ${M('(3; 12)')}: ${M('2·3² = 18 ≠ 12')}.</li>
+       <li>${M('(−2; −8)')}: ${M('a = 2 > 0')} болғанда ${M('y ≥ 0')}, теріс мән болмайды.</li></ol>
+       <div class="ru">Подставляем координаты в формулу: подходит только (−2; 8). При a > 0 значения y не могут быть отрицательными.</div>`,
+  err:`Жиі қате: ${M('(−2)² = −4')} деп есептеу → C нұсқасын таңдау.`,
+  d:[['функция графигіне тиісті нүктені анықтайды',1]]},
+ {pts:1,obj:'7.4.1.12',
+  q:`${M('y = ')}${F('k','x')} функциясының графигі ${M('A(3; −4)')} нүктесі арқылы өтеді. ${M('k')} коэффициентін табыңыз.`,
+  ru:'График функции y = k/x проходит через точку A(3; −4). Найдите коэффициент k.',
+  ans:`Жауабы: ${M('k = −12')}`,
+  sol:`<ol><li>${M('y = ')}${F('k','x')} ⟹ ${M('k = x · y')}.</li><li>${M('k = 3 · (−4) = −12')}.</li><li>Функция: ${M('y = −')}${F('12','x')}.</li></ol>
+       <div class="ru">Из формулы k = x·y; k = 3·(−4) = −12.</div>`,
+  err:`Жиі қате: ${M('k = y : x = −4/3')} деп бөлу.`,
+  d:[['нүкте координаталарын пайдаланып, k коэффициентін табады',1]]},
+ {pts:1,obj:'7.4.1.12',
+  q:`Суретте кескінделген графикке сәйкес функцияны таңдаңыз.`+hyperSVG(-3,[1,-3])+opts([`${M('y = ')}${F('3','x')}`,M('y = −3x²'),`${M('y = −')}${F('3','x')}`,M('y = 3x³')],2),
+  ru:'Выберите функцию, соответствующую графику на рисунке.',
+  ans:`Жауабы: C) ${M('y = −')}${F('3','x')}`,
+  sol:`<ol><li>График — гипербола (екі тармақ), сондықтан ${M('y = ')}${F('k','x')} түріндегі функция; парабола мен кубтық парабола сәйкес емес.</li>
+       <li>Тармақтары II және IV ширектерде ⟹ ${M('k < 0')}.</li>
+       <li>Белгіленген нүкте ${M('(1; −3)')}: ${M('k = 1·(−3) = −3')}.</li></ol>
+       <div class="ru">Гипербола во II и IV четвертях ⇒ k &lt; 0; по точке (1; −3) получаем k = −3.</div>`,
+  err:`Жиі қате: таңбаға назар аудармай A) ${M('y = 3/x')} таңдау.`,
+  d:[['гиперболаның орналасуы және белгіленген нүкте бойынша функцияны анықтайды',1]]},
+ {pts:1,obj:'7.4.1.12',
+  q:`${M('y = ax³')} функциясының графигі ${M('M(2; −4)')} нүктесі арқылы өтеді. ${M('a')} коэффициентін табыңыз.`,
+  ru:'График функции y = ax³ проходит через точку M(2; −4). Найдите коэффициент a.',
+  ans:`Жауабы: ${M('a = −')}${F('1','2')} ${M('= −0,5')}`,
+  sol:`<ol><li>Координаталарды қоямыз: ${M('−4 = a · 2³')}.</li><li>${M('−4 = 8a')} ⟹ ${M('a = −4 : 8 = −0,5')}.</li></ol>
+       <div class="ru">Подставляем: −4 = 8a, откуда a = −1/2.</div>`,
+  err:`Жиі қате: ${M('2³ = 6')} немесе ${M('2³ = 4')} деп есептеу.`,
+  d:[['нүкте координаталарын пайдаланып, a коэффициентін табады',1]]},
+ {pts:2,obj:'7.3.3.1',
+  q:`7-сынып оқушыларының бір айда оқыған кітаптарының саны туралы деректер жиналды:<div class="data">${DATA1.join('; ')}</div>
+     а) Таңдаманың көлемін табыңыз. ә) Вариациялық қатардың құлашын табыңыз.`,
+  ru:'Собраны данные о количестве книг, прочитанных за месяц. а) Найдите объём выборки. б) Найдите размах вариационного ряда.',
+  ans:`Жауабы: а) ${M('n = 20')}; ә) ${M('R = 4')}`,
+  sol:`<ol><li>Таңдама көлемі — барлық мәндердің саны: ${M('n = 20')}.</li>
+       <li>Вариациялық қатар (өсу ретімен): <span class="math" style="white-space:normal">0; 1; 1; 1; 1; 2; 2; 2; 2; 2; 2; 2; 2; 3; 3; 3; 3; 3; 4; 4</span>.</li>
+       <li>Құлашы: ${M('R = x<sub>max</sub> − x<sub>min</sub> = 4 − 0 = 4')}.</li></ol>
+       <div class="ru">Объём выборки — число всех значений (20). Размах — разность наибольшего и наименьшего значений: 4 − 0 = 4.</div>`,
+  err:`Жиі қате: көлемге әртүрлі нұсқалар санын (5) жазу; құлашты ${M('4 − 1 = 3')} деп 0-ді ескермеу.`,
+  d:[['таңдаманың көлемін табады',1],['вариациялық қатардың құлашын табады',1]]},
+ {pts:2,obj:'7.3.3.2, 7.3.3.4',
+  q:`5-тапсырмадағы деректер бойынша жиілік кестесін толтырыңыз (абсолютті жиіліктер).`,
+  ru:'По данным задания 5 заполните таблицу частот (абсолютные частоты).',
+  ans:`Жауабы:`+T([['Нұсқа, x','0','1','2','3','4'],['Жиілік, n',{c:'g',v:1},{c:'g',v:4},{c:'g',v:8},{c:'g',v:5},{c:'g',v:2}]]),
+  sol:`<ol><li>Әр нұсқаның неше рет кездесетінін санаймыз (вариациялық қатар бойынша ыңғайлы).</li>
+       <li>Тексеру: ${M('1 + 4 + 8 + 5 + 2 = 20 = n')} ✓</li></ol>
+       <div class="ru">Считаем, сколько раз встречается каждое значение; сумма частот должна равняться объёму выборки.</div>`,
+  err:`Бағалау: 5 ұяшық дұрыс — 2 балл; 3–4 ұяшық — 1 балл; 0–2 ұяшық — 0 балл.`,
+  d:[['барлық нұсқалардың абсолютті жиіліктерін дұрыс жазады (3–4 ұяшық — 1 балл)',2]]},
+ {pts:1,obj:'7.3.3.2',
+  q:`5-тапсырмадағы деректер бойынша ${M('3')} нұсқасының салыстырмалы жиілігін табыңыз.`,
+  ru:'Найдите относительную частоту варианты 3.',
+  ans:`Жауабы: ${M('w = ')}${F('5','20')}${M(' = 0,25')} (25%)`,
+  sol:`<ol><li>${M('w = ')}${F('n','N')} — нұсқа жиілігінің таңдама көлеміне қатынасы.</li><li>${M('w = 5 : 20 = 0,25')}.</li></ol>
+       <div class="ru">Относительная частота = частота варианты / объём выборки = 5/20 = 0,25.</div>`,
+  err:`Жиі қате: жауапқа абсолютті жиілікті (5) жазу.`,
+  d:[['нұсқаның салыстырмалы жиілігін есептейді',1]]},
+ {pts:1,obj:'7.3.3.5',
+  q:`Бақылау жұмысы бойынша бағалар кестесі, ${M('n = 25')}:`+T([['Баға, x','2','3','4','5'],['Жиілік, n','2','6','9','5'],['Салыстырмалы жиілік, w','0,08','0,24','0,36','0,2']])+
+     opts(['Кесте дұрыс толтырылған','Жиіліктердің қосындысы таңдама көлеміне (25) тең емес, сондықтан кесте қате','Салыстырмалы жиіліктердің қосындысы 1-ден үлкен болуы керек','Нұсқалар кему ретімен орналасуы керек'],1),
+  ru:'Проверьте правильность данных в таблице и выберите верное утверждение.',
+  ans:`Жауабы: B`,
+  sol:`<ol><li>Жиіліктер қосындысы: ${M('2 + 6 + 9 + 5 = 22 ≠ 25')} — қате.</li>
+       <li>Салыстырмалы жиіліктер қосындысы: ${M('0,08 + 0,24 + 0,36 + 0,2 = 0,88 ≠ 1')} — бұл да кестенің толық емес екенін көрсетеді.</li>
+       <li>Ереже: ${M('Σn = N')}, ${M('Σw = 1')}.</li></ol>
+       <div class="ru">Сумма частот 22 ≠ 25, сумма относительных частот 0,88 ≠ 1 ⇒ таблица заполнена неверно.</div>`,
+  err:'Тек салыстырмалы жиіліктерді бөлек тексеріп (2/25 = 0,08 т.с.с. дұрыс), A нұсқасын таңдау.',
+  d:[['кестедегі қатені анықтап, дұрыс тұжырымды таңдайды',1]]},
+ {pts:2,obj:'7.3.3.6, 7.3.3.7',
+  q:`Оқушылардың тест бойынша дұрыс жауаптар санының жиілік алқабы (${M('x')} — дұрыс жауаптар саны, ${M('n')} — оқушылар саны).`+polySVG([5,6,7,8,9,10],[2,4,8,6,3,2])+
+     `а) Ең үлкен жиілікке ие нұсқаны табыңыз. ә) Таңдаманың көлемін табыңыз.`,
+  ru:'Полигон частот числа верных ответов. а) Найдите варианту с наибольшей частотой. б) Найдите объём выборки.',
+  ans:`Жауабы: а) ${M('x = 7')}; ә) ${M('n = 25')}`,
+  sol:`<ol><li>Алқаптан оқимыз:</li></ol>`+T([['x','5','6','7','8','9','10'],['n','2','4',{c:'g',v:8},'6','3','2']])+
+      `<ol start="2"><li>Ең жоғарғы нүкте ${M('n = 8')}, оған ${M('x = 7')} сәйкес.</li><li>${M('N = 2 + 4 + 8 + 6 + 3 + 2 = 25')}.</li></ol>
+       <div class="ru">Самая высокая точка полигона — x = 7 (частота 8). Объём выборки — сумма всех частот: 25.</div>`,
+  err:`Жиі қате: а) бөлімінде нұсқаның орнына жиілікті (8) жазу.`,
+  d:[['ең үлкен жиілікке ие нұсқаны анықтайды',1],['жиілік алқабы бойынша таңдама көлемін табады',1]]},
+ {pts:1,obj:'7.3.3.7',
+  q:`9-тапсырмадағы жиілік алқабы бойынша 8 және одан көп дұрыс жауап берген оқушылардың үлесін пайызбен табыңыз.`,
+  ru:'Найдите в процентах долю учащихся, давших 8 и более верных ответов.',
+  ans:`Жауабы: 44%`,
+  sol:`<ol><li>${M('x ≥ 8')}: ${M('6 + 3 + 2 = 11')} оқушы.</li><li>${M('11 : 25 = 0,44 = 44%')}.</li></ol>
+       <div class="ru">x ≥ 8: 6 + 3 + 2 = 11 учащихся; 11/25 = 0,44 = 44%.</div>`,
+  err:`Жиі қате: 8-ді қоспай, тек ${M('x > 8')} санау → ${M('5/25 = 20%')}.`,
+  d:[['шартты қанағаттандыратын нұсқалардың үлесін пайызбен есептейді',1]]}
+],
+2:[
+ {pts:1,obj:'7.4.1.12',
+  q:`${M('y = −3x²')} функциясының графигіне тиісті нүктені көрсетіңіз.`+opts([M('(−2; 12)'),M('(1; 3)'),M('(2; −12)'),M('(−1; −9)')],2),
+  ru:'Укажите точку, принадлежащую графику функции y = −3x².',
+  ans:`Жауабы: C) ${M('(2; −12)')}`,
+  sol:`<ol><li>${M('x = 2')}: ${M('y = −3·2² = −3·4 = −12')} ✓</li>
+       <li>${M('a = −3 < 0')} болғанда ${M('y ≤ 0')}, сондықтан ${M('(−2; 12)')} және ${M('(1; 3)')} тиісті емес.</li>
+       <li>${M('(−1; −9)')}: ${M('−3·(−1)² = −3 ≠ −9')}.</li></ol>
+       <div class="ru">При a &lt; 0 значения y неположительны; подстановкой подходит только (2; −12).</div>`,
+  err:`Жиі қате: ${M('−3·(−2)² = 12')} деп таңбаны қате алу → A нұсқасы.`,
+  d:[['функция графигіне тиісті нүктені анықтайды',1]]},
+ {pts:1,obj:'7.4.1.12',
+  q:`${M('y = ')}${F('k','x')} функциясының графигі ${M('B(−5; −2)')} нүктесі арқылы өтеді. ${M('k')} коэффициентін табыңыз.`,
+  ru:'График функции y = k/x проходит через точку B(−5; −2). Найдите k.',
+  ans:`Жауабы: ${M('k = 10')}`,
+  sol:`<ol><li>${M('k = x · y = (−5)·(−2) = 10')}.</li><li>Функция: ${M('y = ')}${F('10','x')}.</li></ol>
+       <div class="ru">k = x·y = (−5)·(−2) = 10.</div>`,
+  err:`Жиі қате: екі теріс санның көбейтіндісін теріс деп алу (${M('k = −10')}).`,
+  d:[['нүкте координаталарын пайдаланып, k коэффициентін табады',1]]},
+ {pts:1,obj:'7.4.1.12',
+  q:`Суретте кескінделген графикке сәйкес функцияны таңдаңыз.`+hyperSVG(2,[1,2])+opts([`${M('y = −')}${F('2','x')}`,`${M('y = ')}${F('2','x')}`,M('y = 2x²'),M('y = −2x³')],1),
+  ru:'Выберите функцию, соответствующую графику.',
+  ans:`Жауабы: B) ${M('y = ')}${F('2','x')}`,
+  sol:`<ol><li>График — гипербола ⟹ ${M('y = ')}${F('k','x')}.</li><li>Тармақтары I және III ширектерде ⟹ ${M('k > 0')}.</li><li>Нүкте ${M('(1; 2)')}: ${M('k = 1·2 = 2')}.</li></ol>
+       <div class="ru">Гипербола в I и III четвертях ⇒ k &gt; 0; по точке (1; 2) k = 2.</div>`,
+  err:`Жиі қате: таңбаны ескермей A) нұсқасын таңдау.`,
+  d:[['гиперболаның орналасуы және белгіленген нүкте бойынша функцияны анықтайды',1]]},
+ {pts:1,obj:'7.4.1.12',
+  q:`${M('y = ax³')} функциясының графигі ${M('N(−2; 2)')} нүктесі арқылы өтеді. ${M('a')} коэффициентін табыңыз.`,
+  ru:'График функции y = ax³ проходит через точку N(−2; 2). Найдите a.',
+  ans:`Жауабы: ${M('a = −')}${F('1','4')} ${M('= −0,25')}`,
+  sol:`<ol><li>${M('2 = a · (−2)³')}.</li><li>${M('(−2)³ = −8')} ⟹ ${M('2 = −8a')} ⟹ ${M('a = 2 : (−8) = −0,25')}.</li></ol>
+       <div class="ru">(−2)³ = −8, поэтому 2 = −8a и a = −1/4.</div>`,
+  err:`Жиі қате: ${M('(−2)³ = 8')} деп алып, ${M('a = 1/4')} алу.`,
+  d:[['нүкте координаталарын пайдаланып, a коэффициентін табады',1]]},
+ {pts:2,obj:'7.3.3.1',
+  q:`Сынып оқушыларының отбасындағы балалар саны туралы деректер:<div class="data">${DATA2.join('; ')}</div>а) Таңдаманың көлемін табыңыз. ә) Вариациялық қатардың құлашын табыңыз.`,
+  ru:'Данные о количестве детей в семьях учащихся. а) Объём выборки. б) Размах.',
+  ans:`Жауабы: а) ${M('n = 25')}; ә) ${M('R = 4')}`,
+  sol:`<ol><li>Мәндер саны: ${M('n = 25')}.</li>
+       <li>Вариациялық қатар: <span class="math" style="white-space:normal">1; 1; 1; 1; 2; 2; 2; 2; 2; 2; 2; 2; 3; 3; 3; 3; 3; 3; 3; 4; 4; 4; 4; 5; 5</span>.</li>
+       <li>${M('R = 5 − 1 = 4')}.</li></ol>
+       <div class="ru">Объём — 25 значений; размах 5 − 1 = 4.</div>`,
+  err:`Жиі қате: құлаш ретінде ең үлкен мәнді (5) жазу.`,
+  d:[['таңдаманың көлемін табады',1],['вариациялық қатардың құлашын табады',1]]},
+ {pts:2,obj:'7.3.3.2, 7.3.3.4',
+  q:`5-тапсырмадағы деректер бойынша жиілік кестесін толтырыңыз (абсолютті жиіліктер).`,
+  ru:'Заполните таблицу абсолютных частот по данным задания 5.',
+  ans:`Жауабы:`+T([['Нұсқа, x','1','2','3','4','5'],['Жиілік, n',{c:'g',v:4},{c:'g',v:8},{c:'g',v:7},{c:'g',v:4},{c:'g',v:2}]]),
+  sol:`<ol><li>Әр нұсқаны санаймыз.</li><li>Тексеру: ${M('4 + 8 + 7 + 4 + 2 = 25 = n')} ✓</li></ol>
+       <div class="ru">Сумма частот равна объёму выборки — это проверка.</div>`,
+  err:`Бағалау: 5 ұяшық дұрыс — 2 балл; 3–4 ұяшық — 1 балл; 0–2 ұяшық — 0 балл.`,
+  d:[['барлық нұсқалардың абсолютті жиіліктерін дұрыс жазады (3–4 ұяшық — 1 балл)',2]]},
+ {pts:1,obj:'7.3.3.2',
+  q:`5-тапсырмадағы деректер бойынша ${M('3')} нұсқасының салыстырмалы жиілігін табыңыз.`,
+  ru:'Найдите относительную частоту варианты 3.',
+  ans:`Жауабы: ${M('w = ')}${F('7','25')}${M(' = 0,28')} (28%)`,
+  sol:`<ol><li>${M('w = 7 : 25 = 0,28')}.</li></ol><div class="ru">w = 7/25 = 0,28.</div>`,
+  err:`Жиі қате: ${M('7 : 20')} деп бөлу (таңдама көлемін 20 деп алу).`,
+  d:[['нұсқаның салыстырмалы жиілігін есептейді',1]]},
+ {pts:1,obj:'7.3.3.5',
+  q:`Спорт секциясына барған күндер саны, ${M('n = 20')}:`+T([['Күндер саны, x','1','2','3','4'],['Жиілік, n','5','8','4','3'],['Салыстырмалы жиілік, w','0,25','0,4',{c:'bad',v:'0,25'},'0,15']])+
+     opts(['Кесте дұрыс толтырылған','Жиіліктердің қосындысы 20-ға тең емес','3 нұсқасының салыстырмалы жиілігі қате есептелген: ол 0,2 болуы керек','Салыстырмалы жиіліктер тек пайызбен жазылады'],2),
+  ru:'Проверьте таблицу и выберите верное утверждение.',
+  ans:`Жауабы: C`,
+  sol:`<ol><li>${M('Σn = 5 + 8 + 4 + 3 = 20')} ✓ — B нұсқасы дұрыс емес.</li>
+       <li>${M('5/20 = 0,25')} ✓; ${M('8/20 = 0,4')} ✓; ${M('4/20 = 0,2')} ✗ (кестеде 0,25); ${M('3/20 = 0,15')} ✓.</li>
+       <li>${M('Σw = 1,05 ≠ 1')} — қатені растайды.</li></ol>
+       <div class="ru">Частоты в сумме дают 20, но для варианты 3: 4/20 = 0,2, а не 0,25; сумма относительных частот 1,05 ≠ 1.</div>`,
+  err:'Тек жиіліктер қосындысын тексеріп (20 ✓), A нұсқасын таңдау.',
+  d:[['кестедегі қатені анықтап, дұрыс тұжырымды таңдайды',1]]},
+ {pts:2,obj:'7.3.3.6, 7.3.3.7',
+  q:`Оқушылардың үй тапсырмасына бір күнде жұмсаған уақытының жиілік алқабы (${M('x')} — уақыт, сағат; ${M('n')} — оқушылар саны).`+polySVG([1,2,3,4,5,6],[3,6,7,9,4,1])+
+     `а) Ең үлкен жиілікке ие нұсқаны табыңыз. ә) Таңдаманың көлемін табыңыз.`,
+  ru:'Полигон частот времени на домашнее задание. а) Варианта с наибольшей частотой. б) Объём выборки.',
+  ans:`Жауабы: а) ${M('x = 4')}; ә) ${M('n = 30')}`,
+  sol:T([['x','1','2','3','4','5','6'],['n','3','6','7',{c:'g',v:9},'4','1']])+
+      `<ol><li>Ең үлкен жиілік ${M('9')}, оған ${M('x = 4')} сәйкес.</li><li>${M('N = 3 + 6 + 7 + 9 + 4 + 1 = 30')}.</li></ol>
+       <div class="ru">Наибольшая частота 9 у варианты x = 4; объём выборки — 30.</div>`,
+  err:`Жиі қате: а) бөлімінде жиілікті (9) жазу.`,
+  d:[['ең үлкен жиілікке ие нұсқаны анықтайды',1],['жиілік алқабы бойынша таңдама көлемін табады',1]]},
+ {pts:1,obj:'7.3.3.7',
+  q:`9-тапсырмадағы жиілік алқабы бойынша үй тапсырмасына 2 сағаттан аспайтын уақыт жұмсаған оқушылардың үлесін пайызбен табыңыз.`,
+  ru:'Найдите в процентах долю учащихся, тративших не более 2 часов.',
+  ans:`Жауабы: 30%`,
+  sol:`<ol><li>«2 сағаттан аспайды» ⟹ ${M('x ≤ 2')}: ${M('3 + 6 = 9')} оқушы.</li><li>${M('9 : 30 = 0,3 = 30%')}.</li></ol>
+       <div class="ru">«Не более 2» означает x ≤ 2: 3 + 6 = 9 учащихся; 9/30 = 30%.</div>`,
+  err:`Жиі қате: «аспайтын» сөзін «кем» деп түсініп, тек ${M('x = 1')} алу → 10%.`,
+  d:[['шартты қанағаттандыратын нұсқалардың үлесін пайызбен есептейді',1]]}
+]};
+
+function render(v){
+  let h=`<h2>${v}-нұсқа · жауаптар мен талдау</h2>`;
+  V[v].forEach((t,i)=>{
+    h+=`<div class="q"><div class="qh"><span class="qn">${i+1}-тапсырма</span><span class="qp">${t.obj} · ${t.pts} балл</span></div>
+        <div>${t.q}</div><div class="ru">${t.ru}</div>
+        <div class="ans">${t.ans}</div>
+        <div class="sol"><b class="h">Шешуі / талдау</b>${t.sol}</div>
+        ${t.err?`<div class="err"><b>Назар аударыңыз:</b> ${t.err}</div>`:''}
+        ${D(t.d)}</div>`;
+  });
+  h+=`<div class="box" style="text-align:right;font-weight:700">Барлығы: 13 балл</div>`;
+  document.getElementById('sV'+v).innerHTML=h;
+}
+render(1); render(2);
+
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));
+  document.querySelectorAll('.sec').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); document.getElementById(b.dataset.s).classList.add('on'); window.scrollTo(0,0);
+}));
+</script>
+</body>
+</html>
